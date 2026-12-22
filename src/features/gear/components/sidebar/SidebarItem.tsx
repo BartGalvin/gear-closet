@@ -20,7 +20,7 @@ export default function SidebarItem({ item }: SidebarItemProps) {
       data: {
         type: "sidebar-item",
         itemId: item.id,
-      } as SidebarItemDragData,
+      } satisfies SidebarItemDragData,
     });
 
   return (
